@@ -8678,6 +8678,25 @@ const movies = [
     "rated": "R"
   },
   {
+    "title": "GoodFellas",
+    "tmdbTitle": "GoodFellas",
+    "type": "movie",
+    "tmdbId": 769,
+    "poster": "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2.jpg",
+    "year": "1990",
+    "runtime": "145m",
+    "genre": "Drama / Crime",
+    "rated": "R",
+    "director": "Martin Scorsese",
+    "cast": "Robert De Niro, Ray Liotta, Joe Pesci, Lorraine Bracco, Paul Sorvino, Frank Sivero",
+    "synopsis": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+    "physical": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere"
+    ]
+  },
+  {
     "title": "Goonies, The",
     "tmdbTitle": "The Goonies",
     "type": "movie",
