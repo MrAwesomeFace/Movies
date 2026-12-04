@@ -22692,6 +22692,25 @@ const movies = [
     "rated": "R"
   },
   {
+    "title": "Zack Snyder's Justice League",
+    "tmdbTitle": "Zack Snyder's Justice League",
+    "type": "movie",
+    "tmdbId": 791373,
+    "poster": "https://image.tmdb.org/t/p/w500/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg",
+    "year": "2021",
+    "runtime": "242m",
+    "genre": "Action / Adventure / Fantasy",
+    "rated": "R",
+    "director": "Zack Snyder",
+    "cast": "Ben Affleck, Henry Cavill, Gal Gadot, Ray Fisher, Jason Momoa, Ezra Miller",
+    "synopsis": "Determined to ensure Superman's ultimate sacrifice was not in vain, Bruce Wayne aligns forces with Diana Prince with plans to recruit a team of metahumans to protect the world from an approaching threat of catastrophic proportions.",
+    "physical": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere"
+    ]
+  },
+  {
     "title": "Zodiac",
     "tmdbTitle": "Zodiac",
     "type": "movie",
