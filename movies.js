@@ -19905,6 +19905,25 @@ const movies = [
     "rated": "R"
   },
   {
+    "title": "Superman",
+    "tmdbTitle": "Superman",
+    "type": "movie",
+    "tmdbId": 1061474,
+    "poster": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
+    "year": "2025",
+    "runtime": "130m",
+    "genre": "Science Fiction / Adventure / Action",
+    "rated": "PG-13",
+    "director": "James Gunn",
+    "cast": "David Corenswet, Rachel Brosnahan, Nicholas Hoult, Edi Gathegi, Nathan Fillion, Isabela Merced",
+    "synopsis": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent.",
+    "physical": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere"
+    ]
+  },
+  {
     "title": "Surviving Christmas",
     "type": "movie",
     "tmdbId": 15566,
