@@ -473,6 +473,29 @@ const movies = [
     "rated": "R"
   },
   {
+    "title": "8-Bit Christmas",
+    "tmdbTitle": "8-Bit Christmas",
+    "type": "movie",
+    "tmdbId": 802217,
+    "poster": "https://image.tmdb.org/t/p/w500/5YwaISdOwp8Zu6O7kwBeUn8a7Pu.jpg",
+    "year": "2021",
+    "runtime": "98m",
+    "genre": "Family / Comedy",
+    "rated": "PG",
+    "director": "Michael Dowse",
+    "cast": "Winslow Fegley, Neil Patrick Harris, Steve Zahn, June Diane Raphael, Bellaluna Resnick, Sophia Reid-Gantzert",
+    "synopsis": "In suburban Chicago during the late 1980s, ten-year-old Jake Doyle embarks on a herculean quest to get the latest and greatest video game system for Christmas.",
+    "physical": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere",
+      "Prime"
+    ],
+    "categories": [
+      "christmas"
+    ]
+  },
+  {
     "title": "A Bad Moms Christmas",
     "tmdbTitle": "A Bad Moms Christmas",
     "type": "movie",
