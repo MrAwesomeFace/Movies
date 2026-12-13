@@ -5618,8 +5618,10 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
-    "categories": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere"
+    ],
     "rated": "R",
     "tmdbTitle": "Die Hard 2"
   },
