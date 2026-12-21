@@ -4064,6 +4064,26 @@ const movies = [
     "rated": "NR"
   },
   {
+    "title": "Christmas with the Campbells",
+    "tmdbTitle": "Christmas with the Campbells",
+    "type": "movie",
+    "tmdbId": 934559,
+    "poster": "https://image.tmdb.org/t/p/w500/eZATja47WCrQNJqZw34Qa8OeHwT.jpg",
+    "year": "2022",
+    "runtime": "88m",
+    "genre": "Comedy / Romance",
+    "rated": "NR",
+    "director": "Clare Niederpruem",
+    "cast": "Brittany Snow, Justin Long, Alex Moffat, Julia Duffy, George Wendt, JoAnna Garcia Swisher",
+    "synopsis": "After her boyfriend Shawn breaks up with her right before Christmas, Jesse is persuaded by Shawn’s parents to still spend the holiday with them while he is away. There, she develops a connection with his cousin David, complicating matters when Shawn returns.",
+    "physical": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere",
+      "Prime"
+    ]
+  },
+  {
     "title": "Christmas with the Kranks",
     "tmdbTitle": "Christmas with the Kranks",
     "type": "movie",
