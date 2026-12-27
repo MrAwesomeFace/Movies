@@ -4510,6 +4510,25 @@ const movies = [
     "rated": "R"
   },
   {
+    "title": "Coneheads",
+    "tmdbTitle": "Coneheads",
+    "type": "movie",
+    "tmdbId": 9612,
+    "poster": "https://image.tmdb.org/t/p/w500/4eHnstayi28SCHv8ATcISFEv1Rl.jpg",
+    "year": "1993",
+    "runtime": "87m",
+    "genre": "Comedy / Science Fiction",
+    "rated": "PG",
+    "director": "Steve Barron",
+    "cast": "Dan Aykroyd, Jane Curtin, Michael McKean, Laraine Newman, Jason Alexander, Lisa Jane Persky",
+    "synopsis": "A pair of aliens arrive on Earth to prepare for invasion, but crash instead. With enormous cone-shaped heads, robotlike walks and an appetite for toilet paper, aliens Beldar and Prymatt don't exactly blend in with the population of Paramus, N.J. But for some reason, everyone believes them when they say they're from France.",
+    "physical": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere"
+    ]
+  },
+  {
     "title": "Confidence",
     "tmdbTitle": "Confidence",
     "type": "movie",
