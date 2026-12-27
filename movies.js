@@ -1508,6 +1508,25 @@ const movies = [
     "tmdbTitle": "An Evening with Kevin Smith 2: Evening Harder"
   },
   {
+    "title": "Anchorman: The Legend of Ron Burgundy",
+    "tmdbTitle": "Anchorman: The Legend of Ron Burgundy",
+    "type": "movie",
+    "tmdbId": 8699,
+    "poster": "https://image.tmdb.org/t/p/w500/mhZIcRePT7U8viFQVjt1ZjYIsR4.jpg",
+    "year": "2004",
+    "runtime": "95m",
+    "genre": "Comedy",
+    "rated": "PG-13",
+    "director": "Adam McKay",
+    "cast": "Will Ferrell, Christina Applegate, Paul Rudd, Steve Carell, David Koechner, Fred Willard",
+    "synopsis": "It's the 1970s and San Diego anchorman Ron Burgundy is the top dog in local TV, but that's all about to change when ambitious reporter Veronica Corningstone arrives as a new employee at his station.",
+    "physical": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere"
+    ]
+  },
+  {
     "title": "And Then There Were None",
     "tmdbTitle": "And Then There Were None",
     "type": "tv",
