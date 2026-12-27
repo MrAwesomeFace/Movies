@@ -20752,7 +20752,10 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango",
+      "Movies Anywhere"
+    ],
     "rated": "PG-13",
     "tmdbTitle": "Tommy Boy"
   },
