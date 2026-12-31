@@ -16109,7 +16109,9 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango"
+    ],
     "season": 5
   },
   {
@@ -16128,7 +16130,9 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango"
+    ],
     "season": 1
   },
   {
@@ -16147,7 +16151,9 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango"
+    ],
     "season": 4
   },
   {
@@ -16166,7 +16172,9 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango"
+    ],
     "season": 2
   },
   {
@@ -16185,7 +16193,9 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango"
+    ],
     "season": 7
   },
   {
@@ -16204,7 +16214,9 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango"
+    ],
     "season": 6
   },
   {
@@ -16223,7 +16235,9 @@ const movies = [
     "physical": [
       "DVD"
     ],
-    "digital": [],
+    "digital": [
+      "Fandango"
+    ],
     "season": 3
   },
   {
